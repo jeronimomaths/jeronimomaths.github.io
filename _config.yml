@@ -22,10 +22,10 @@ minimal: false             # use a dark header
 
 navigation:                # accepts {file, title, url, icon, sidebaricon}
   # - {file: "index.md", title: "Home"}
-  - {file: "research.md", title: "Research"}
-  - {file: "teaching.md", title: "Teaching"} 
-  - {file: "contact.md", title: "Contact"}
-  - {file: "misc.md", title: "Miscellaneous"}
+  - {file: "research.md", title: "research"}
+  - {file: "teaching.md", title: "teaching"} 
+  - {file: "contact.md", title: "contact"}
+  - {file: "misc.md", title: "miscellaneous"}
 
 external:                  # shows a footer with social links - for available icons see fontawesome.com/icons and Academicons, e.g. arxiv
   - {title: Mail, icon: envelope, url: "mailto:jeronimo.garcia-mejia@warwick.ac.uk"}
