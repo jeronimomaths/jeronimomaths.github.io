@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Research"
+title: "research"
 ---
 I wrote a short text about one of my recent works aimed at a large mathematical audience. This can be found <a href="https://www.maths.ox.ac.uk/node/74266" target="_blank">here</a>. 
 
