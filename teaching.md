@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Teaching
+title: teaching
 ---
 
 At the **Karlsruhe Institute of Technology** I was teacher's assistent of the following courses:
