@@ -4,7 +4,7 @@ title: "Research"
 ---
 I wrote a short text about one of my recent works aimed at a large mathematical audience. This can be found <a href="https://www.maths.ox.ac.uk/node/74266" target="_blank">here</a>. 
 
-<h2>  <span style="font-weight:normal"> preprints </span> </h2>
+<h2>  <span style="font-weight:normal"> Preprints </span> </h2>
 
 <ol  reversed class="preprint-list">
   {% for paper in site.data.preprints %}
@@ -12,7 +12,7 @@ I wrote a short text about one of my recent works aimed at a large mathematical 
   {% endfor %}
 </ol> 
 
-<h2>  <span style="font-weight:normal"> publications </span> </h2>
+<h2>  <span style="font-weight:normal"> Publications </span> </h2>
 
 
 <ol reversed class="research-list">
