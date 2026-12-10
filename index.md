@@ -2,9 +2,9 @@
 layout: page
 ---
 
-<img align="right" width="300" height="250" style="margin:16px;" src="/assets/IMG_4313.jpeg">
+<img align="right" width="300" height="250" style="margin:16px;" src="/assets/IMG_6657.jpeg">
 
-<h2> <span style="font-weight:normal"> About me </span> </h2>
+<h2> <span style="font-weight:normal"> about me </span> </h2>
 
 I am a Research Fellow at the Mathematics Institute, [University of Warwick](https://warwick.ac.uk/fac/sci/maths/) working with [Ric Wade](https://ricwade.github.io). I started this position as a Postdoctoral Research Associate at the Mathematical Institute, [University of Oxford](https://www.maths.ox.ac.uk), before moving to Warwick together with Ric Wade. 
 
@@ -12,7 +12,7 @@ I completed my PhD at the [Karlsruhe Institute of Technology](https://www.math.k
 
 I am one of the organisers of the Warwick [Geometry and Topology seminar](https://warwick.ac.uk/fac/sci/maths/research/events/seminars/areas/geomtop/).
 
-<h2><span style="font-weight:normal"> Research interests </span></h2> 
+<h2><span style="font-weight:normal"> research interests </span></h2> 
 
 I use topological, combinatorial, and geometric techniques to study infinite groups. My research interests include automorphisms of non-positively curved groups, the geometry of their subgroups, and the quasi-isometry classification of nilpotent groups. The Dehn function of a group has plays a central role in my work across these topics.
 
