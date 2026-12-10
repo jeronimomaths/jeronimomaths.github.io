@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Contact"
+title: "contact"
 ---
 
 Email: jeronimo.garcia-mejia@warwick.ac.uk <!--jeronimo.maths (at) gmail (dot) com-->
