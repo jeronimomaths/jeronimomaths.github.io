@@ -10,7 +10,7 @@
     id: "2507.07566"
     url: "https://arxiv.org/abs/2507.07566"
   extra:
-    label: "Case study"
+    label: "case study"
     url: "https://www.maths.ox.ac.uk/node/74266"
 
 - title: "On the Dehn functions of central products of nilpotent groups"
@@ -23,6 +23,7 @@
   arxiv:
     id: "2310.11144"
     url: "https://arxiv.org/abs/2310.11144v3"
+    
 - title: "Random Dehn function of groups"
   authors:
     - goldsborough
