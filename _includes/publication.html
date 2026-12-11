@@ -46,6 +46,15 @@
     </a>
   {% endif %}
 
+  {% if include.paper["journal.link"] %}
+  ·
+  <a href="{{ include.paper['journal.link'] }}"
+     target="_blank"
+     rel="noopener noreferrer">
+    Journal
+  </a>
+{% endif %}
+
   {% if include.paper.extra %}
     ·
     <a href="{{ include.paper.extra.url }}"
