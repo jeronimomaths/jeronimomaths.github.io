@@ -2,7 +2,7 @@
 layout: page
 ---
 
-<img align="right" width="300" height="250" style="margin:16px;" src="/assets/IMG_6657.JPG">
+<img align="right" width="300" height="250" style="margin:15px;" src="/assets/IMG_6657.JPG">
 
 <h2> <span style="font-weight:normal"> About me </span> </h2>
 
